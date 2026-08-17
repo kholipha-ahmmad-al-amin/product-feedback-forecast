@@ -1,0 +1,17 @@
+{
+  "number": 547,
+  "name": "product-feedback-forecast",
+  "title": "Product Feedback Forecast",
+  "niche": "feedback voting and theme extraction",
+  "target_user": "product teams",
+  "primary_skill": "TypeScript product UX",
+  "secondary_skills": "Forecast, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "fit a reproducible baseline trend to historical records for feedback voting and theme extraction.",
+  "input_data": "time-indexed records",
+  "expected_output": "forecast table and error metrics",
+  "uniqueness": "Domain product-feedback addresses feedback voting and theme extraction; workflow forecast uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 55,
+  "workflow_index": 7
+}
